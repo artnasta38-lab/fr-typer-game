@@ -1,0 +1,13 @@
+{
+  "mapping": {
+    "é": "AltGr+e",
+    "è": "AltGr+[",
+    "ê": "AltGr+6",
+    "à": "AltGr+a",
+    "ô": "AltGr+6",
+    "î": "AltGr+i",
+    "ç": "AltGr+c",
+    "œ": "AltGr+o",
+    "ù": "AltGr+u"
+  }
+}
